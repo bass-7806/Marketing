@@ -110,7 +110,11 @@ Scope: ทำให้ทุก AI และ designer ใช้กฎชุด�
 |---|---|---|
 | `Logo Bwell Ergo Blue.png` (2 สำเนา: id `1csaHamib1P3LrNgCvyfPpeWRHzqhu4KA`, `1eaZOS1-TrAHmCXoydNfeUijTk8aE5eCf`) | สีโลโก้ `#008AD0` (เลิกใช้) | แทนด้วยไฟล์ recolor `#0D99DB` (โปร่งใส, 1080×1080, ® ครบ) · แจ้งทีมเลิกใช้ไฟล์เดิม |
 | `Logo Bwell Ergo White.png` | ไม่กระทบ (สีขาว) | คงไว้ |
-| ไฟล์ vector ต้นทาง (.ai / .svg) ถ้ามี | น่าจะเป็น `#008AD0` เช่นกัน — ยังไม่ได้ตรวจ | recolor ต้นทางเป็น `#0D99DB` แล้ว export ใหม่ |
+| ไม่มีไฟล์ vector ชื่อ "Ergo" บน Drive · รูปทรง Ergo = `Logo Bwell [แนวตั้ง]` (ตรวจ 2026-12-22) | — | ใช้ไฟล์แนวตั้งเป็น master ของ Ergo |
+| `Logo Bwell [แนวตั้ง].ai` (id `1DczXlPLiJGNyIm2lRytPKd00OglKwul4`) | หน้า 2 (ฟ้า) = RGB 0/138/208 `#008AD0` · หน้า 1 `#383838` · หน้า 3 ขาว | เปลี่ยน swatch ฟ้าเป็น RGB 13/153/219 `#0D99DB` ใน Illustrator แล้ว export PNG/SVG ใหม่ |
+| `Logo Bwell [แนวตั้ง].svg` (id `1MbH7bQawtGfon4FGZreDkdmJlMjV_fVE`) | `.cls-1{fill:#008ad0}` | แทนด้วยไฟล์ recolor `#0D99DB` (แก้แค่ค่าสี 1 จุด) |
+| `Logo Bwell 2026.ai` (แนวนอน, id `1czKdWrVGWPlZ480U2XjCez3QNphdK2o5`) | หน้า 1 `#008AD0` · หน้า 2 พื้นฟ้า `#168ACB` (อีกเฉด) · หน้า 3 `#231F20` | recolor หน้า 1 + 2 เป็น `#0D99DB` |
+| `Logo Bwell [Blue].ai` (แนวนอน, id `13zZpvTCqP145mW7zEbdJFTZ6jU1x-gOD`) | CMYK C75.4 M23.8 Y0 K0 (render ≈ `#139BD7`) — ไฟล์งานพิมพ์ | ค่า CMYK ของ `#0D99DB` ยัง TBC ใน CI → Bass ล็อกค่า CMYK ก่อนแก้ |
 
 ## 4. ROLL-OUT CHECKLIST
 
