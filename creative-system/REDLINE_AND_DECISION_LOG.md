@@ -17,6 +17,7 @@ Scope: ทำให้ทุก AI และ designer ใช้กฎชุด�
 | Q4 | Logo size | แนวนอนกว้าง 28.5% W · แนวตั้ง/จัตุรัสสูง 11.4% H · margin ข้าง 5.9% บน 2.85% |
 | Q11 (2026-10-22) | Logo position | **TOP-LEFT ทุกงาน** แทน top-right · margin ซ้าย 5.9% W / บน 2.85% H · ขนาดเดิม · 9:16 อยู่ใต้ safe area บน 250px |
 | Q5 | Sub-brand logo | Ergo = เก้าอี้ + เบาะ · Beauty = Hair Styling · Bwell = ที่เหลือ |
+| Q12 (2026-12-22) | Ergo logo — หมอน + สี master file | หมอนเพื่อสุขภาพ (Relaxing / Original) ใช้ **Bwell Ergo logo พร้อม ®** · ไฟล์ทางการ `Logo Bwell Ergo Blue.png` บน Drive เป็น `#008AD0` (เลิกใช้) → **recolor เป็น `#0D99DB`** ใช้แทนไฟล์เดิมทุกงาน |
 | Q6 | ราคาบน artwork | ได้ทุก channel เมื่อ verify จาก bwell.co.th + URL + เวลาตรวจ |
 | Q7 | QC | Dual 10/10 (Bwell CI QC แบบถ่วงน้ำหนัก §12 + Beauty QC §23.10) |
 | Q8 | Positioning | ใช้คู่กัน: Brand = Total wellness for everyday life · Category Air/Water/Clean = Home Environment Wellness |
@@ -102,6 +103,14 @@ Scope: ทำให้ทุก AI และ designer ใช้กฎชุด�
 | Brand color: #005D9D (primary navy) | Brand Blue #0D99DB · Gradient #0D99DB → #005D9D (180°) |
 | Fonts: DB Helvethaica X (TH,EN), Poppins (EN), Kanit (TH) | Fonts ตามหมวด: Electronics = DB Helvethaica X · Ergo/Sports = Kanit · Beauty EN = Poppins / TH = Kanit |
 | Positioning: Home Environment Wellness | Brand: Total wellness for everyday life · Category Air/Water/Clean: Home Environment Wellness |
+
+### 3.7 Logo master files บน Drive (Q12)
+
+| ไฟล์ | ปัญหา | แก้ |
+|---|---|---|
+| `Logo Bwell Ergo Blue.png` (2 สำเนา: id `1csaHamib1P3LrNgCvyfPpeWRHzqhu4KA`, `1eaZOS1-TrAHmCXoydNfeUijTk8aE5eCf`) | สีโลโก้ `#008AD0` (เลิกใช้) | แทนด้วยไฟล์ recolor `#0D99DB` (โปร่งใส, 1080×1080, ® ครบ) · แจ้งทีมเลิกใช้ไฟล์เดิม |
+| `Logo Bwell Ergo White.png` | ไม่กระทบ (สีขาว) | คงไว้ |
+| ไฟล์ vector ต้นทาง (.ai / .svg) ถ้ามี | น่าจะเป็น `#008AD0` เช่นกัน — ยังไม่ได้ตรวจ | recolor ต้นทางเป็น `#0D99DB` แล้ว export ใหม่ |
 
 ## 4. ROLL-OUT CHECKLIST
 
