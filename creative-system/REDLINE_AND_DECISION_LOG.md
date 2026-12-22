@@ -18,6 +18,7 @@ Scope: ทำให้ทุก AI และ designer ใช้กฎชุด�
 | Q11 (2026-10-22) | Logo position | **TOP-LEFT ทุกงาน** แทน top-right · margin ซ้าย 5.9% W / บน 2.85% H · ขนาดเดิม · 9:16 อยู่ใต้ safe area บน 250px |
 | Q5 | Sub-brand logo | Ergo = เก้าอี้ + เบาะ · Beauty = Hair Styling · Bwell = ที่เหลือ |
 | Q12 (2026-12-22) | Ergo logo — หมอน + สี master file | หมอนเพื่อสุขภาพ (Relaxing / Original) ใช้ **Bwell Ergo logo พร้อม ®** · ไฟล์ทางการ `Logo Bwell Ergo Blue.png` บน Drive เป็น `#008AD0` (เลิกใช้) → **recolor เป็น `#0D99DB`** ใช้แทนไฟล์เดิมทุกงาน |
+| Q13 (2026-12-22) | CMYK งานพิมพ์ของ `#0D99DB` | **ดีไซเนอร์แปลงเองใน Illustrator** ด้วย color profile ที่โรงพิมพ์ใช้ → ส่งค่า CMYK + ชื่อ profile ให้ Bass อนุมัติ → ล็อกลง CI (ระหว่างนี้ CMYK = TBC) |
 | Q6 | ราคาบน artwork | ได้ทุก channel เมื่อ verify จาก bwell.co.th + URL + เวลาตรวจ |
 | Q7 | QC | Dual 10/10 (Bwell CI QC แบบถ่วงน้ำหนัก §12 + Beauty QC §23.10) |
 | Q8 | Positioning | ใช้คู่กัน: Brand = Total wellness for everyday life · Category Air/Water/Clean = Home Environment Wellness |
@@ -114,7 +115,7 @@ Scope: ทำให้ทุก AI และ designer ใช้กฎชุด�
 | `Logo Bwell [แนวตั้ง].ai` (id `1DczXlPLiJGNyIm2lRytPKd00OglKwul4`) | หน้า 2 (ฟ้า) = RGB 0/138/208 `#008AD0` · หน้า 1 `#383838` · หน้า 3 ขาว | เปลี่ยน swatch ฟ้าเป็น RGB 13/153/219 `#0D99DB` ใน Illustrator แล้ว export PNG/SVG ใหม่ |
 | `Logo Bwell [แนวตั้ง].svg` (id `1MbH7bQawtGfon4FGZreDkdmJlMjV_fVE`) | `.cls-1{fill:#008ad0}` | แทนด้วยไฟล์ recolor `#0D99DB` (แก้แค่ค่าสี 1 จุด) |
 | `Logo Bwell 2026.ai` (แนวนอน, id `1czKdWrVGWPlZ480U2XjCez3QNphdK2o5`) | หน้า 1 `#008AD0` · หน้า 2 พื้นฟ้า `#168ACB` (อีกเฉด) · หน้า 3 `#231F20` | recolor หน้า 1 + 2 เป็น `#0D99DB` |
-| `Logo Bwell [Blue].ai` (แนวนอน, id `13zZpvTCqP145mW7zEbdJFTZ6jU1x-gOD`) | CMYK C75.4 M23.8 Y0 K0 (render ≈ `#139BD7`) — ไฟล์งานพิมพ์ | ค่า CMYK ของ `#0D99DB` ยัง TBC ใน CI → Bass ล็อกค่า CMYK ก่อนแก้ |
+| `Logo Bwell [Blue].ai` (แนวนอน, id `13zZpvTCqP145mW7zEbdJFTZ6jU1x-gOD`) | CMYK C75.4 M23.8 Y0 K0 (render ≈ `#139BD7`) — ไฟล์งานพิมพ์ | รอค่า CMYK จากดีไซเนอร์ (Q13) → Bass อนุมัติ → แก้ไฟล์ |
 
 ## 4. ROLL-OUT CHECKLIST
 
